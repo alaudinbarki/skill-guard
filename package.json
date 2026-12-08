@@ -1,0 +1,16 @@
+{
+  "name": "skill-guard",
+  "version": "0.1.0",
+  "description": "Static security scanner for Claude Code / agent skills and plugins — run before you install one.",
+  "type": "module",
+  "bin": {
+    "skill-audit": "./skill-audit.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
